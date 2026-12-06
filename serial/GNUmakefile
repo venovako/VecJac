@@ -1,4 +1,3 @@
-# MARCH=common-avx512 for KNLs
 ifndef LIBPVN
 LIBPVN:=../../libpvn
 endif # !LIBPVN

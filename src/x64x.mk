@@ -1,4 +1,3 @@
-# MARCH=common-avx512 for KNLs
 SHELL:=/bin/bash
 ARCH:=$(shell uname)
 ifndef ABI

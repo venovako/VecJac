@@ -2,7 +2,6 @@ SHELL:=/bin/bash
 ARCH:=$(shell uname)
 ifndef MARCH
 MARCH:=Host
-# COMMON-AVX512 for KNLs
 endif # !MARCH
 ifndef ABI
 ABI:=ilp64
